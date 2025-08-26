@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Birthday Greeting</title>
+    <style>
+        body {
+            background: #ffebcd;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 50px;
+            color: #d2691e;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 0;
+        }
+        p {
+            font-size: 1.5em;
+            margin-top: 5px;
+            margin-bottom: 30px;
+            color: #8b4513;
+        }
+        .cake {
+            font-size: 5em;
+            animation: bounce 1.5s infinite alternate;
+            margin-bottom: 20px;
+        }
+        @keyframes bounce {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-20px); }
+        }
+        .wish-button {
+            background-color: #ffa07a;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 4px #d9724f;
+            transition: background-color 0.3s ease;
+        }
+        .wish-button:hover {
+            background-color: #ff7f50;
+        }
+    </style>
+</head>
+<body>
+    <div class="cake">🎂</div>
+    <h1> Advance Happy Birthday surya !</h1>
+    <p>Wishing you a day filled with love, laughter, and joy #stay with loved one.</p>
+    <button class="wish-button" onclick="alert('Have an amazing birthday! 🎉')">Send Wishes</button>
+</body>
+</html>
